@@ -5,14 +5,16 @@
 * See other user albums and photos on homepage
 
 # Photos
-* Upload photos (with or without putting in an album)
-* View 
+* From user profile, user can click on a button to upload photos (to an upload or just to photo stream)
+* User can click on photo to open gallery view, showing comments feature and allowing to scroll through collection (album or camera roll)
 * Comments
 
 # Comments
-* Create, delete comments on photos
+* On photo view page, can upload comments as well as edit/delete user's comments
 
 # Albums
-* Create, read, update, Delete
+* View albums on other user pages
+* On own page, click button to create an album
+* Album will be created, and user can separately add photos to album
 * View other albums; scroll through individual photos
 
