@@ -1,4 +1,4 @@
-# Wireframe
+#Wireframe
 
 <img width="471" alt="Screenshot 2023-05-15 at 5 45 01 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/1b389d88-1021-4ea3-914a-5b688de6bc5e">
 <img width="450" alt="Screenshot 2023-05-15 at 5 45 33 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/9a21e77d-75fb-4cf5-85b5-e543e007343f">
