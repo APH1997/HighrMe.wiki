@@ -11,6 +11,9 @@
 
 ## Homepage (authentication required)
 <img width="916" alt="Screenshot 2023-05-15 at 5 49 21 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/62ff961d-5a2e-47d9-b46f-725bef89610f">
+### Homepage content feed
+<img width="838" alt="home-page-content-card" src="https://github.com/APH1997/HighrMe/assets/118479307/2cdfd81a-0317-4d00-8aa4-b1e17783b853">
+
 
 ## User page - photostream tab
 <img width="1390" alt="Screenshot 2023-05-15 at 5 50 07 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/7cd535ac-565b-46e9-8ac1-07117fd4ef5c">
