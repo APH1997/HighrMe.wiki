@@ -11,7 +11,11 @@
 
 ## Homepage (authentication required)
 <img width="916" alt="Screenshot 2023-05-15 at 5 49 21 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/62ff961d-5a2e-47d9-b46f-725bef89610f">
+
+## User page - photostream tab
 <img width="1390" alt="Screenshot 2023-05-15 at 5 50 07 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/7cd535ac-565b-46e9-8ac1-07117fd4ef5c">
+
+## User page - album tab
 <img width="1382" alt="Screenshot 2023-05-15 at 5 50 22 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/39d989b9-af83-447e-b28b-f3a320c8b90c">
 <img width="1412" alt="Screenshot 2023-05-15 at 5 52 11 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/212a14d1-21d6-4fa1-8ef4-cabf2b9d0051">
 <img width="1351" alt="Screenshot 2023-05-15 at 5 54 32 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/48ebe949-aa3d-4b5f-b98c-ec59bd973c87">
