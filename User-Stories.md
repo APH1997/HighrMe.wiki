@@ -1,6 +1,6 @@
 # User
 * Splash page: Signup or login with valid credentials
-* Visit other user pages
+* Upon signup or login, redirect to home page displaying oth
 * Customizer profile (cover photo, bio)
 * Access photo upload from anywhere on site
 * Go to profile to create albums from uploaded photos
