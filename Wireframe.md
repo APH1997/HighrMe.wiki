@@ -26,8 +26,12 @@
 
 ## User page - no photos/albums
 <img width="1351" alt="Screenshot 2023-05-15 at 5 54 32 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/48ebe949-aa3d-4b5f-b98c-ec59bd973c87">
-
 <img width="1297" alt="Screenshot 2023-05-15 at 6 25 24 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/5624cf26-32ba-4253-93f7-277f6d2887b7">
+
+## Create Album
+<img width="1205" alt="create-album-select-photos" src="https://github.com/APH1997/HighrMe/assets/118479307/ae4a7d3c-c476-4098-9cb6-2f6440224772">
+<img width="707" alt="add-to-album" src="https://github.com/APH1997/HighrMe/assets/118479307/cabe47f0-3717-4d94-9844-b457967fab05">
+<img width="638" alt="create-album-modal" src="https://github.com/APH1997/HighrMe/assets/118479307/a05a9a8c-5863-4262-8c9d-8410f48c26ad">
 
 ## Upload Photos
 <img width="1379" alt="upload photos" src="https://github.com/APH1997/HighrMe/assets/118479307/80bc7390-cac0-416a-93f8-43b7d3f244e8">
