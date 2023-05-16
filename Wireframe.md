@@ -30,7 +30,11 @@
 
 ## Create Album
 <img width="1205" alt="create-album-select-photos" src="https://github.com/APH1997/HighrMe/assets/118479307/ae4a7d3c-c476-4098-9cb6-2f6440224772">
+
+### Add to existing album modal
 <img width="707" alt="add-to-album" src="https://github.com/APH1997/HighrMe/assets/118479307/cabe47f0-3717-4d94-9844-b457967fab05">
+
+### Create new album modal
 <img width="638" alt="create-album-modal" src="https://github.com/APH1997/HighrMe/assets/118479307/a05a9a8c-5863-4262-8c9d-8410f48c26ad">
 
 ## Upload Photos
