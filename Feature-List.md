@@ -4,10 +4,10 @@
 * userpage
 
 # Photos
-* full CRUD (authentication required
+* full CRUD (authentication required)
 
 # Albums
-* full CRUD (authentication
+* full CRUD (authentication required)
 
 # Comments/Replies
-* Create, Read, Delete
+* Create, Read, Delete comments/reply chains
