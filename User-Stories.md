@@ -2,7 +2,10 @@
 * Splash page: Signup or login with valid credentials
 * Visit other user pages
 * Customizer profile (cover photo, bio)
+* Access photo upload from anywhere on site
+* Go to profile to create albums from uploaded photos
 * See other user albums and photos on homepage
+
 
 # Photos
 * From user profile, user can click on a button to upload photos (to an upload or just to photo stream)
