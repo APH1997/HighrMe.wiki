@@ -37,6 +37,10 @@
 ### Create new album modal
 <img width="638" alt="create-album-modal" src="https://github.com/APH1997/HighrMe/assets/118479307/a05a9a8c-5863-4262-8c9d-8410f48c26ad">
 
+### Creat new photo modal
+<img width="638" alt="create-photo-modal" src="https://github.com/APH1997/HighrMe/assets/118479307/6a38cba9-d09b-4a33-bc67-fd72ea5d3629">
+
+
 ## Upload Photos
 <img width="1379" alt="upload photos" src="https://github.com/APH1997/HighrMe/assets/118479307/80bc7390-cac0-416a-93f8-43b7d3f244e8">
 
