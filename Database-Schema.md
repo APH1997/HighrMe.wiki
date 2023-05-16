@@ -1,2 +1,3 @@
 
-<img width="711" alt="Screenshot 2023-05-15 at 5 42 30 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/aef15b7d-3157-49b9-b033-f35989de4f0a">
+<img width="788" alt="Screenshot 2023-05-15 at 8 17 32 PM" src="https://github.com/APH1997/HighrMe/assets/118479307/8ec86f8e-3089-4cc5-9958-bd11416a54c7">
+
