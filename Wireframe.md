@@ -5,7 +5,11 @@
 
 ## Log in landing page
 <img width="450" alt="Screenshot 2023-05-15 at 5 45 33 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/9a21e77d-75fb-4cf5-85b5-e543e007343f">
+
+## Nav/header
 <img width="1407" alt="Screenshot 2023-05-15 at 5 47 27 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/ab5ec5d5-6a3c-437c-9c02-61da6fba891d">
+
+## Homepage (authentication required)
 <img width="916" alt="Screenshot 2023-05-15 at 5 49 21 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/62ff961d-5a2e-47d9-b46f-725bef89610f">
 <img width="1390" alt="Screenshot 2023-05-15 at 5 50 07 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/7cd535ac-565b-46e9-8ac1-07117fd4ef5c">
 <img width="1382" alt="Screenshot 2023-05-15 at 5 50 22 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/39d989b9-af83-447e-b28b-f3a320c8b90c">
