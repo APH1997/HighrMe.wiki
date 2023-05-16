@@ -24,6 +24,7 @@
 ## User page - about tab
 <img width="1412" alt="Screenshot 2023-05-15 at 5 52 11 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/212a14d1-21d6-4fa1-8ef4-cabf2b9d0051">
 
+## User page - edit account drop down
 <img width="216" alt="Screenshot 2023-05-15 at 6 15 22 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/7d78cf42-1819-495d-b7ec-4065b20906a4">
 <img width="1412" alt="Screenshot 2023-05-15 at 6 21 41 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/d1ec2464-e283-4a09-9e53-f9f640bebf9d">
 <img width="1297" alt="Screenshot 2023-05-15 at 6 25 24 PM" src="https://github.com/APH1997/Flickr_Clone/assets/118479307/5624cf26-32ba-4253-93f7-277f6d2887b7">
